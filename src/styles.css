@@ -147,3 +147,24 @@ button { border: 0; background: none; cursor: pointer; }
   .timeline-item p, .project-index-card p, .article-placeholder p, .innovation-card p, .resume-panel p { font-size: 14px; }
   .contact-form label, .footer-nav a, .footer-nav button, .footer-pending { font-size: 12px; }
 }
+
+.portfolio-faq { padding-top: 100px; padding-bottom: 110px; background: #e8e1d5; }
+.faq-heading { display: grid; grid-template-columns: 1fr 1fr; gap: 12vw; align-items: end; padding: 65px 0 45px; }
+.faq-heading h2 { font: 500 clamp(44px, 6vw, 80px)/.9 var(--display); letter-spacing: -.08em; margin: 0; }
+.faq-heading h2 em { color: var(--orange); font-style: normal; }
+.faq-heading p { max-width: 380px; color: var(--muted); font-size: 14px; line-height: 1.6; margin: 0 0 3px; }
+.faq-list { border-top: 1px solid var(--line); }
+.faq-list details { border-bottom: 1px solid var(--line); padding: 20px 0; }
+.faq-list summary { cursor: pointer; list-style: none; font: 500 19px var(--display); letter-spacing: -.03em; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: '+'; float: right; color: var(--orange); font: 24px var(--sans); }
+.faq-list details[open] summary::after { content: '−'; }
+.faq-list details p { max-width: 760px; color: var(--muted); font-size: 14px; line-height: 1.7; margin: 16px 30px 0 0; }
+.faq-contact { margin-top: 25px; }
+@media (max-width: 640px) {
+ .portfolio-faq { padding-top: 72px; padding-bottom: 80px; }
+ .faq-heading { display: block; padding: 42px 0 30px; }
+ .faq-heading p { margin-top: 20px; }
+ .faq-list summary { font-size: 16px; }
+ .faq-list details p { font-size: 14px; }
+}
