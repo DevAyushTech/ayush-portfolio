@@ -56,8 +56,14 @@ export function getStructuredData(pathname: string): Record<string, unknown>[] {
   const project = projects.find((item) => pathname === `/projects/${item.id}`)
   const article = meta.article
   const creative = project ? { '@type': 'CreativeWork', '@id': absoluteUrl(pathname), name: project.name, description: project.description, url: absoluteUrl(pathname), author: { '@id': absoluteUrl('/#person') }, keywords: project.stack.join(', '), genre: project.category } : null
+  const faqSchema = pathname === '/' ? { '@type': 'FAQPage', mainEntity: [
+    { '@type': 'Question', name: 'What does Ayush Kumar Singh study?', acceptedAnswer: { '@type': 'Answer', text: 'Ayush is a B.Tech Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at Narula Institute of Technology in West Bengal, India.' } },
+    { '@type': 'Question', name: 'What kind of projects does Ayush build?', acceptedAnswer: { '@type': 'Answer', text: 'His work spans AI and machine learning, React interfaces, Python and FastAPI backends, geospatial and satellite-imagery exploration, developer tools and blockchain experiments.' } },
+    { '@type': 'Question', name: 'Where can I see Ayush’s code and project updates?', acceptedAnswer: { '@type': 'Answer', text: 'Public repositories and code activity are available on GitHub. The portfolio also includes dedicated project and hackathon pages with summaries of selected work and links where a public repository or demo is available.' } },
+    { '@type': 'Question', name: 'How can I contact Ayush about a project or collaboration?', acceptedAnswer: { '@type': 'Answer', text: 'Use the contact page or email connect-ayushkumarsingh@gmail.com. You can also find his professional profile on LinkedIn.' } },
+  ] } : null
   const articleSchema = article ? { '@type': 'Article', '@id': absoluteUrl(pathname), headline: article.headline, description: meta.description, datePublished: article.datePublished, timeRequired: article.readingTime, author: { '@id': absoluteUrl('/#person') }, mainEntityOfPage: absoluteUrl(pathname) } : null
-  return [person, website, profilePage, breadcrumb, ...(creative ? [creative] : []), ...(articleSchema ? [articleSchema] : [])]
+  return [person, website, profilePage, breadcrumb, ...(creative ? [creative] : []), ...(articleSchema ? [articleSchema] : []), ...(faqSchema ? [faqSchema] : [])]
 }
 
 export function metaHead(pathname: string): string {
