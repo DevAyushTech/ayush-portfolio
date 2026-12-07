@@ -1,0 +1,9 @@
+Privacy information for visitors to Ayush Kumar Singh's portfolio.
+
+This is a personal portfolio website. The site does not intentionally request sensitive personal information through its public pages. Visitors who contact the owner by email or open external social links will use those third-party services directly.
+
+The website is hosted on Vercel. The hosting provider may process technical request data, such as IP address, browser details, and request logs, to deliver and secure the website. Please refer to Vercel's privacy information for details about its processing.
+
+No analytics or advertising tracking is declared by this site in its current source configuration. If analytics, embedded third-party services, or contact forms are introduced later, this notice should be updated to describe them accurately.
+
+For privacy questions about this site, contact: connect.ayushkumarsingh@gmail.com
