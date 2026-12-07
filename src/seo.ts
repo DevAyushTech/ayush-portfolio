@@ -11,8 +11,8 @@ export type PageMeta = {
 
 export const pageMeta: Record<string, PageMeta> = {
   '/': {
-    title: 'Ayush Kumar Singh | AI/ML Developer & CSE Student',
-    description: `${profile.name} (${profile.alternateName}) is a B.Tech CSE AI/ML student in West Bengal, India. Explore his projects, engineering work and developer profile.`,
+    title: 'Ayush Kumar Singh | AI/ML Developer & CSE Student Portfolio',
+    description: `${profile.name} (${profile.alternateName}) is a B.Tech CSE AI/ML student in West Bengal, India. Explore his projects, engineering work and developer profile today.`,
     path: '/',
   },
   '/about': { title: 'About Ayush Kumar Singh | AI/ML & Full-Stack Builder', description: `Learn about ${profile.name}, also known as ${profile.alternateName}, a CSE student in West Bengal building AI/ML, full-stack, and experimental technology projects.`, path: '/about' },
