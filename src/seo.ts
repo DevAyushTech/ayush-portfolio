@@ -11,8 +11,8 @@ export type PageMeta = {
 
 export const pageMeta: Record<string, PageMeta> = {
   '/': {
-    title: 'Ayush Kumar Singh (Ayush Singh) | AI/ML Developer',
-    description: `${profile.name} (${profile.alternateName}) is a B.Tech CSE and AI/ML student in West Bengal. Explore his software projects and developer profile.`,
+    title: 'Ayush Kumar Singh | AI/ML Developer & CSE Student',
+    description: `${profile.name} (${profile.alternateName}) is a B.Tech CSE AI/ML student in West Bengal, India. Explore his projects, engineering work and developer profile.`,
     path: '/',
   },
   '/about': { title: 'About Ayush Kumar Singh | AI/ML & Full-Stack Builder', description: `Learn about ${profile.name}, also known as ${profile.alternateName}, a CSE student in West Bengal building AI/ML, full-stack, and experimental technology projects.`, path: '/about' },
@@ -21,6 +21,7 @@ export const pageMeta: Record<string, PageMeta> = {
   '/hackathons': { title: 'Hackathons & Innovation | Ayush Kumar Singh', description: 'A project-led look at hackathon and innovation explorations by Ayush Kumar Singh across AI/ML, satellite imagery, orbital data, and backend systems.', path: '/hackathons' },
   '/writing': { title: 'Engineering Journal | Ayush Kumar Singh', description: 'Notes and future technical writing topics from Ayush Kumar Singh on AI/ML learning, hackathon building, and practical software engineering.', path: '/writing' },
   '/contact': { title: 'Contact Ayush Kumar Singh | AI/ML & Full-Stack Developer', description: 'Connect with Ayush Kumar Singh about thoughtful software problems, AI/ML projects, full-stack experiments, and collaboration.', path: '/contact' },
+  '/privacy': { title: 'Privacy | Ayush Kumar Singh', description: 'Privacy information for visitors to the portfolio of Ayush Kumar Singh, including contact and external-link information.', path: '/privacy' },
   '/resume': { title: 'Resume | Ayush Kumar Singh', description: 'Resume and professional profile for Ayush Kumar Singh, B.Tech CSE student specializing in Artificial Intelligence & Machine Learning.', path: '/resume' },
   '/admin': { title: 'Portfolio Admin | Ayush Kumar Singh', description: 'Private portfolio content management.', path: '/admin', noindex: true },
 }
@@ -49,7 +50,7 @@ export function getMeta(pathname: string): PageMeta {
 export function getStructuredData(pathname: string): Record<string, unknown>[] {
   const meta = getMeta(pathname)
   const person = personJsonLd()
-  const website = { '@type': 'WebSite', '@id': absoluteUrl('/#website'), url: absoluteUrl('/'), name: 'Ayush Kumar Singh', alternateName: 'Ayush Singh AI/ML Developer Portfolio', publisher: { '@id': absoluteUrl('/#person') } }
+  const website = { '@type': 'WebSite', '@id': absoluteUrl('/#website'), url: absoluteUrl('/'), name: 'Ayush Kumar Singh', alternateName: 'Ayush Singh AI/ML Developer Portfolio', description: pageMeta['/'].description, sameAs: person.sameAs, publisher: { '@id': absoluteUrl('/#person') } }
   const profilePage = { '@type': 'ProfilePage', '@id': absoluteUrl('/#profile'), url: absoluteUrl('/'), mainEntity: { '@id': absoluteUrl('/#person') }, name: 'Ayush Kumar Singh — AI/ML Developer Portfolio' }
   const breadcrumb = { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: absoluteUrl('/') }, ...(pathname !== '/' ? [{ '@type': 'ListItem', position: 2, name: meta.title.split(' | ')[0], item: absoluteUrl(pathname) }] : [])] }
   const project = projects.find((item) => pathname === `/projects/${item.id}`)
