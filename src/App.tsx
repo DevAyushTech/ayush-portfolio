@@ -133,6 +133,7 @@ function HomePage({ navigate, portfolioContent }: { navigate: (path: string) => 
     <SkillsSection />
     <JourneyPreview navigate={navigate} />
     <HackathonPreview navigate={navigate} />
+    <PortfolioFaq navigate={navigate} />
     <WritingPreview navigate={navigate} />
     <ContactSection showToast={() => navigate('/contact')} />
   </>
@@ -187,6 +188,20 @@ function ResumePage({ navigate }: { navigate: (path: string) => void }) {
     </div>
   </PageLayout>
 }
+function PortfolioFaq({ navigate }: { navigate: (path: string) => void }) {
+  return <section className="section-pad portfolio-faq" aria-labelledby="portfolio-faq-title">
+    <SectionKicker number="08" label="QUICK ANSWERS / FAQ" />
+    <div className="faq-heading"><h2 id="portfolio-faq-title">A few useful<br /><em>answers.</em></h2><p>Quick context about my studies, engineering interests and ways to get in touch.</p></div>
+    <div className="faq-list">
+      <details><summary>What does Ayush Kumar Singh study?</summary><p>Ayush is a B.Tech Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at Narula Institute of Technology in West Bengal, India. This portfolio documents his learning journey, technical interests and project work.</p></details>
+      <details><summary>What kind of projects does Ayush build?</summary><p>His work spans AI and machine learning, React interfaces, Python and FastAPI backends, geospatial and satellite-imagery exploration, developer tools and blockchain experiments. Individual project pages describe each idea and its current status without inventing performance claims.</p></details>
+      <details><summary>Where can I see Ayush's code and project updates?</summary><p>Public repositories and code activity are available on GitHub. The portfolio also includes dedicated project and hackathon pages with summaries of selected work and links where a public repository or demo is available.</p></details>
+      <details><summary>How can I contact Ayush about a project or collaboration?</summary><p>Use the contact page or email connect-ayushkumarsingh@gmail.com. You can also find his professional profile on LinkedIn. A contact-form submission opens an email draft in your own email app; it does not send anything automatically.</p></details>
+    </div>
+    <button className="inline-link faq-contact" onClick={() => navigate('/contact')}>Get in touch <ArrowUpRight size={15} /></button>
+  </section>
+}
+
 function NotFound({ navigate }: { navigate: (path: string) => void }) { return <PageLayout kicker="404 / NOT FOUND" number="ERR" title={<>This page<br /><span>isn't here.</span></>} intro="The requested route does not exist in Ayush Kumar Singh’s digital system."><button className="button button-dark" onClick={() => navigate('/')}>Return home <ArrowRight size={15} /></button></PageLayout> }
 function PageLayout({ kicker, number, title, intro, children }: { kicker: string; number: string; title: ReactNode; intro: string; children?: ReactNode }) { return <section className="inner-page section-pad"><SectionKicker number={number} label={kicker} /><div className="inner-hero"><h1>{title}</h1><p>{intro}</p></div>{children}</section> }
 
