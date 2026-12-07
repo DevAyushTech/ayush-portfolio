@@ -160,6 +160,7 @@ export function personJsonLd() {
     url: absoluteUrl('/'),
     jobTitle: 'AI/ML Developer & CSE Student',
     description: profile.bio,
+    image: absoluteUrl(profile.avatarUrl),
     knowsAbout: ['Artificial Intelligence', 'Machine Learning', 'AI/ML Development', 'Python', 'FastAPI', 'React', 'Full-Stack Development', 'Computer Vision', 'Geospatial AI'],
     address: { '@type': 'PostalAddress', addressRegion: 'West Bengal', addressCountry: 'IN' },
     affiliation: { '@type': 'CollegeOrUniversity', name: profile.education },
