@@ -45,6 +45,8 @@ for (const [pathname, html] of htmlFiles) {
   assert.deepEqual(person.sameAs, realSocials)
   assert(schema['@graph'].some(entity => entity['@type'] === 'BreadcrumbList'))
   assert.equal(html.includes('"@type":"Article"'), false, 'Unpublished writing topics must not claim Article schema')
+  if (pathname === '/') assert(schema['@graph'].some(entity => entity['@type'] === 'FAQPage'), 'Homepage FAQ schema must be present')
+  if (pathname === '/') assert(html.includes('What does Ayush Kumar Singh study?'), 'Visible FAQ content must match FAQ schema')
   for (const url of realSocials) assert(html.includes(`href="${url}"`), `${pathname}: missing real profile link`)
   assert(html.includes(`href="${emailHref}"`), `${pathname}: missing professional email`)
   assert(html.includes(`property="og:url" content="${canonical}"`), `${pathname}: wrong OG URL`)
