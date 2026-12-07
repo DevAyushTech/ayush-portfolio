@@ -1,0 +1,27 @@
+# Ayush Kumar Singh
+
+> Ayush Kumar Singh (also known as Ayush Singh) is a B.Tech Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning in West Bengal, India. This portfolio presents his projects, learning journey, engineering interests, and contact links.
+
+## Key pages
+- [Home](https://dev-ayush-portfolio.vercel.app/): Profile overview, current focus, projects, skills, and contact options.
+- [About](https://dev-ayush-portfolio.vercel.app/about): Education, background, interests, and technical direction.
+- [Projects](https://dev-ayush-portfolio.vercel.app/projects): AI/ML, full-stack, backend, geospatial, and product experiments.
+- [Hackathons](https://dev-ayush-portfolio.vercel.app/hackathons): Project-led hackathon and innovation work.
+- [Journey](https://dev-ayush-portfolio.vercel.app/journey): Learning and engineering journey.
+- [Engineering journal](https://dev-ayush-portfolio.vercel.app/writing): Planned technical notes; topics are not published articles.
+- [Resume](https://dev-ayush-portfolio.vercel.app/resume): Resume page.
+- [Contact](https://dev-ayush-portfolio.vercel.app/contact): Professional contact and social profile links.
+- [Privacy](https://dev-ayush-portfolio.vercel.app/privacy): Privacy information for portfolio visitors.
+
+## Areas of interest
+- Artificial intelligence and machine learning
+- Python and backend engineering
+- React and full-stack application development
+- Computer vision and LLM applications
+- Geospatial AI and satellite imagery
+- Developer tools, automation, and blockchain experiments
+
+## Official profiles
+- [GitHub](https://github.com/DevAyushTech)
+- [LinkedIn](https://www.linkedin.com/in/connect-ayushsingh/)
+- [Instagram](https://www.instagram.com/be.aayushh/)
