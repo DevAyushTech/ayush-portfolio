@@ -1,0 +1,4 @@
+Contact: mailto:connect.ayushkumarsingh@gmail.com
+Expires: 2027-12-31T23:59:59Z
+Preferred-Languages: en, hi
+Canonical: https://dev-ayush-portfolio.vercel.app/.well-known/security.txt
