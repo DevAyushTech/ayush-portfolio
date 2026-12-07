@@ -138,3 +138,12 @@ button { border: 0; background: none; cursor: pointer; }
 @media (max-width: 900px) { .inner-hero { grid-template-columns: 1fr; gap: 31px; }.case-study-grid, .long-page-grid, .contact-form-wrap { gap: 7vw; }.innovation-grid { grid-template-columns: 1fr 1fr; }.innovation-card:last-child { grid-column: span 2; }.hackathon-strip { grid-template-columns: 1fr; }.hackathon-strip > div { min-height: 150px; }.github-section { padding-left: 6vw; padding-right: 6vw; } }
 @media (max-width: 640px) { .inner-page { padding-top: 112px; padding-bottom: 80px; }.inner-hero { padding: 51px 0 55px; }.inner-hero h1 { font-size: 68px; }.inner-hero > p { font-size: 13px; }.project-index-grid, .case-study-grid, .long-page-grid, .contact-form-wrap { display: block; }.project-index-card { min-height: 260px; margin-bottom: 10px; }.case-study-meta { flex-wrap: wrap; gap: 11px; }.case-study-grid { padding-top: 48px; }.case-study-actions { flex-wrap: wrap; }.innovation-grid { display: block; }.innovation-card { min-height: 430px; margin-bottom: 10px; }.article-placeholder { display: block; }.article-placeholder > span { display: block; margin-top: 13px; }.contact-form-wrap { padding-top: 0; }.contact-note { margin-top: 56px; }.journey-full { padding-top: 0; }.identity-card-link { font-size: 10px; }.hackathon-heading { display: block; }.hackathon-heading > p:not(.section-title) { margin-top: 27px; }.hackathon-strip h3 { margin-top: 33px; } }
 @media (prefers-reduced-motion: reduce) { *, *:before, *:after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; } }
+
+.skip-link { position: fixed; top: 8px; left: 8px; z-index: 1000; padding: 12px 16px; transform: translateY(-160%); background: var(--ink); color: var(--paper); font: 12px var(--mono); }
+.skip-link:focus { transform: translateY(0); }
+@media (max-width: 640px) {
+  body { font-size: 16px; }
+  .eyebrow, .section-kicker, .frame-top, .frame-bottom, .project-card-top, .project-card-bottom, .building-meta, .modal-kicker, .modal-label, .system-status, .system-foot { font-size: 12px; }
+  .timeline-item p, .project-index-card p, .article-placeholder p, .innovation-card p, .resume-panel p { font-size: 14px; }
+  .contact-form label, .footer-nav a, .footer-nav button, .footer-pending { font-size: 12px; }
+}
