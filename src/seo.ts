@@ -12,11 +12,11 @@ export type PageMeta = {
 export const pageMeta: Record<string, PageMeta> = {
   '/': {
     title: 'Ayush Kumar Singh | AI/ML Developer & CSE Student Portfolio',
-    description: `${profile.name} (${profile.alternateName}) is a B.Tech CSE AI/ML student in West Bengal, India. Explore his projects, engineering work and developer profile today.`,
+    description: `${profile.name} (${profile.alternateName}) is a B.Tech CSE AI/ML student at Narula Institute of Technology in West Bengal, building artificial intelligence and machine learning projects.`,
     path: '/',
   },
-  '/about': { title: 'About Ayush Kumar Singh | AI/ML & Full-Stack Builder', description: `Learn about ${profile.name}, also known as ${profile.alternateName}, a CSE student in West Bengal building AI/ML, full-stack, and experimental technology projects.`, path: '/about' },
-  '/projects': { title: 'AI & Software Projects | Ayush Singh', description: 'Explore Auto Escrow, SatQuery AI, OrbitRakshak, GhostAudit AI, VerifyX, BloomLink, and other honest project explorations by Ayush Kumar Singh.', path: '/projects' },
+  '/about': { title: 'About Ayush Kumar Singh | AI/ML & Full-Stack Builder', description: `Learn about ${profile.name}, also known as ${profile.alternateName}, a B.Tech CSE student at Narula Institute of Technology exploring artificial intelligence, machine learning, full-stack development, and experimental technology.`, path: '/about' },
+  '/projects': { title: 'AI & Software Projects | Ayush Singh', description: 'Explore AI, machine learning, full-stack software, geospatial, and backend projects by Ayush Kumar Singh, including Auto Escrow, SatQuery AI, OrbitRakshak, and GhostAudit AI.', path: '/projects' },
   '/journey': { title: 'Journey | Ayush Kumar Singh — CSE, AI/ML & Developer', description: 'The learning journey of Ayush Kumar Singh through B.Tech CSE, AI/ML exploration, full-stack development, hackathons, geospatial AI, and blockchain experiments.', path: '/journey' },
   '/hackathons': { title: 'Hackathons & Innovation | Ayush Kumar Singh', description: 'A project-led look at hackathon and innovation explorations by Ayush Kumar Singh across AI/ML, satellite imagery, orbital data, and backend systems.', path: '/hackathons' },
   '/writing': { title: 'Engineering Journal | Ayush Kumar Singh', description: 'Notes and future technical writing topics from Ayush Kumar Singh on AI/ML learning, hackathon building, and practical software engineering.', path: '/writing' },
