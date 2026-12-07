@@ -79,6 +79,8 @@ export function metaHead(pathname: string): string {
     `<meta name="robots" content="${noindex ? 'noindex, nofollow' : 'index, follow'}">`,
     `<link rel="canonical" href="${escapeAttr(canonical)}">`,
     `<meta property="og:type" content="${meta.type || (meta.article ? 'article' : 'website')}">`,
+    `<meta property="og:updated_time" content="2026-12-07T00:00:00+05:30">`,
+    `<meta name="dateModified" content="2026-12-07">`,
     `<meta property="og:title" content="${escapeAttr(meta.title)}">`,
     `<meta property="og:description" content="${escapeAttr(meta.description)}">`,
     `<meta property="og:url" content="${escapeAttr(canonical)}">`,
