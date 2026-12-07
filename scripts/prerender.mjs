@@ -4,6 +4,15 @@ import { fileURLToPath, pathToFileURL } from 'node:url'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const dist = path.join(root, 'dist')
+const staticRootFiles = ['llms.txt', 'privacy.txt']
+for (const name of staticRootFiles) {
+  try { await fs.copyFile(path.join(root, 'public', name), path.join(dist, name)) }
+  catch (error) { if (error.code !== 'ENOENT') throw error }
+}
+await fs.mkdir(path.join(dist, '.well-known'), { recursive: true })
+try { await fs.copyFile(path.join(root, 'public', '.well-known', 'security.txt'), path.join(dist, '.well-known', 'security.txt')) }
+catch (error) { if (error.code !== 'ENOENT') throw error }
+
 const templatePath = path.join(dist, 'index.html')
 const template = await fs.readFile(templatePath, 'utf8')
 const renderer = await import(pathToFileURL(path.join(root, '.ssr', 'entry-server.js')).href)
