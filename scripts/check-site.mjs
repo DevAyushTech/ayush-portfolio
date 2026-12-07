@@ -85,6 +85,7 @@ for (const reference of localReferences) {
 }
 assert(notFound.includes('noindex, nofollow'), '404 must be noindex')
 for (const asset of ['favicon.svg', 'manifest.webmanifest', 'og-image.png']) await fs.access(path.join(dist, asset))
+for (const asset of ['llms.txt', 'privacy.txt', '.well-known/security.txt']) await fs.access(path.join(dist, asset))
 const robots = await fs.readFile(path.join(dist, 'robots.txt'), 'utf8')
 assert(configured ? robots.includes('Allow: /') && robots.includes('Sitemap:') : robots.includes('Disallow: /'), 'robots.txt crawl state is incorrect')
 const sitemap = await fs.readFile(path.join(dist, 'sitemap.xml'), 'utf8')
